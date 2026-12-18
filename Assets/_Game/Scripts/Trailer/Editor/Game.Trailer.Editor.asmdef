@@ -1,0 +1,29 @@
+{
+    "name": "Game.Trailer.Editor",
+    "rootNamespace": "Game.Trailer.Editor",
+    "references": [
+        "Game.Shared",
+        "Game.Editor",
+        "Game.Trailer",
+        "Unity.Timeline",
+        "Unity.Cinemachine",
+        "Unity.Recorder",
+        "Unity.Recorder.Editor",
+        "Unity.Netcode.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!UNITY_SERVER"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,24 @@
+{
+    "name": "Game.Trailer",
+    "rootNamespace": "Game.Trailer",
+    "references": [
+        "Game.Shared",
+        "Game.Client",
+        "Unity.Timeline",
+        "Unity.Cinemachine",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_EDITOR",
+        "!UNITY_SERVER"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

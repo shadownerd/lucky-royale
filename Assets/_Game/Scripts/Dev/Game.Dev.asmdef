@@ -1,0 +1,22 @@
+{
+    "name": "Game.Dev",
+    "rootNamespace": "Game.Dev",
+    "references": [
+        "Game.Shared",
+        "Game.Server",
+        "Unity.Netcode.Runtime",
+        "Unity.InputSystem",
+        "Unity.Collections"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_EDITOR"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
